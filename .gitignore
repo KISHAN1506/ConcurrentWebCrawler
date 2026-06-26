@@ -1,0 +1,14 @@
+# Object Files
+*.o
+
+# Executable Targets
+crawler
+
+# macOS System Files
+.DS_Store
+
+# IDE and Project Configuration
+.vscode/
+.idea/
+cmake-build-debug/
+cmake-build-release/
